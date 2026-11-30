@@ -1,0 +1,951 @@
+[
+    {
+        "entity_name": "worker",
+        "description": "Andhra Pradesh labour profile imported from a CSV extract. Education is mostly school-leaving.",
+        "fields": [
+            {
+                "field_name": "worker_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "sdms_id",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "full_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "gender",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "date_of_birth",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "age",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "phone",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "email",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "aadhaar_last4",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "languages",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "state",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "city",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "pin_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "sector",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "skill",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "job_role",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "qp_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "nsqf_level",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "employment_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "employer_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "employer_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "experience_years",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "monthly_income",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "highest_qualification",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "last_training",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "last_training_year",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "certification_status",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "skill",
+        "description": "Trade catalog for the Andhra Pradesh labour extract.",
+        "fields": [
+            {
+                "field_name": "sector",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "skill_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "skill_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "nsqf_qualification",
+        "description": "NSQF qualification pack used when a pathway is built. pathway_use is direct_employment, upskilling, transition, higher_education, employment, or self_employment.",
+        "fields": [
+            {
+                "field_name": "sector",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "job_role",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "qp_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "nsqf_level",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "nsqf_qualification_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "related_skill",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "pathway_use",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "description",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "counsellor",
+        "description": "General or subject-expert counsellor in an Andhra Pradesh district. A pathway stores the assigned counsellor id.",
+        "fields": [
+            {
+                "field_name": "full_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "phone",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "sector",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "counsellor_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "cadre",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "registration_no",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "qualification",
+        "description": "School-leaving record used when a skill passport is built.",
+        "fields": [
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "qualification_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "qualification_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "board",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "year",
+                "field_data_type": "Integer",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "experience",
+        "description": "Wage-labour history used when a skill passport is built.",
+        "fields": [
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "employer_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "experience_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "role_title",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "years",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "wage_per_day",
+                "field_data_type": "Integer",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "dependent",
+        "description": "Child or other dependent of a worker. Imported from CSV and creatable when a parent adds one.",
+        "fields": [
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "full_name",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "gender",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "age",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "district",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "dependent_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "relationship",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "education",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "career_goal",
+        "description": "Worker choice: career_growth, better_job, or career_change.",
+        "fields": [
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "career_goal_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "goal",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "skill_passport",
+        "description": "One row per worker, built from worker, skill, experience, and qualification.",
+        "fields": [
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "experience_years",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "skill_passport_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "trade",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "skill_summary",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "qualification_summary",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "skill_gap",
+        "description": "Passport plus career goal plus role requirements. level is moderate, zero, or significant.",
+        "fields": [
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "career_goal_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "career_goal",
+                    "join_column": "career_goal_id"
+                }
+            },
+            {
+                "field_name": "skill_passport_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "skill_passport",
+                    "join_column": "skill_passport_id"
+                }
+            },
+            {
+                "field_name": "trade",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "skill_gap_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "level",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "summary",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "assessment",
+        "description": "Dependent psychometric answers. answers is three option indexes separated by pipes, such as 2|2|2.",
+        "fields": [
+            {
+                "field_name": "dependent_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "dependent",
+                    "join_column": "dependent_id"
+                }
+            },
+            {
+                "field_name": "assessment_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "answers",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "assessment_result",
+        "description": "Scored psychometric result. recommended_pathway is higher_education, employment, or self_employment.",
+        "fields": [
+            {
+                "field_name": "dependent_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "dependent",
+                    "join_column": "dependent_id"
+                }
+            },
+            {
+                "field_name": "assessment_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "assessment",
+                    "join_column": "assessment_id"
+                }
+            },
+            {
+                "field_name": "assessment_result_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "creative",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "analytical",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "enterprise",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "recommended_pathway",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "worker_assessment",
+        "description": "Worker psychometric answers. answers is three option indexes separated by pipes, such as 2|2|2.",
+        "fields": [
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "answers",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_assessment_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "worker_assessment_result",
+        "description": "Scored worker psychometric result. recommended_pathway is higher_education, employment, or self_employment.",
+        "fields": [
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "creative",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "analytical",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "enterprise",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "recommended_pathway",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_assessment_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker_assessment",
+                    "join_column": "worker_assessment_id"
+                }
+            },
+            {
+                "field_name": "worker_assessment_result_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "worker_pathway",
+        "description": "One pathway for a worker, built from a skill gap and a scored psychometric result. A counsellor updates status from initial to final.",
+        "fields": [
+            {
+                "field_name": "worker_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker",
+                    "join_column": "worker_id"
+                }
+            },
+            {
+                "field_name": "sector",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "qp_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "nsqf_level",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "counsellor_id",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "skill_gap_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "skill_gap",
+                    "join_column": "skill_gap_id"
+                }
+            },
+            {
+                "field_name": "summary",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_pathway_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "pathway_kind",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "title",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_assessment_result_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker_assessment_result",
+                    "join_column": "worker_assessment_result_id"
+                }
+            }
+        ]
+    },
+    {
+        "entity_name": "worker_pathway_step",
+        "description": "Ordered steps built from a worker pathway.",
+        "fields": [
+            {
+                "field_name": "worker_pathway_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker_pathway",
+                    "join_column": "worker_pathway_id"
+                }
+            },
+            {
+                "field_name": "title",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_pathway_step_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "step_order",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "detail",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "worker_opportunity",
+        "description": "Training or job row built from a final worker pathway. sdms_url is the SDMS redirect.",
+        "fields": [
+            {
+                "field_name": "qp_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "nsqf_level",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "summary",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_pathway_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "worker_pathway",
+                    "join_column": "worker_pathway_id"
+                }
+            },
+            {
+                "field_name": "title",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_opportunity_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "kind",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "sdms_url",
+                "field_data_type": "Text",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "dependent_pathway",
+        "description": "Three pathways for a dependent. chosen marks the one that is kept. A counsellor sets status to final.",
+        "fields": [
+            {
+                "field_name": "sector",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "qp_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "nsqf_level",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "counsellor_id",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "dependent_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "dependent",
+                    "join_column": "dependent_id"
+                }
+            },
+            {
+                "field_name": "summary",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "assessment_result_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "assessment_result",
+                    "join_column": "assessment_result_id"
+                }
+            },
+            {
+                "field_name": "pathway_kind",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "title",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "status",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "dependent_pathway_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "chosen",
+                "field_data_type": "Boolean",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "dependent_pathway_step",
+        "description": "Ordered steps built from a dependent pathway.",
+        "fields": [
+            {
+                "field_name": "title",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "step_order",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "detail",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "dependent_pathway_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "dependent_pathway",
+                    "join_column": "dependent_pathway_id"
+                }
+            },
+            {
+                "field_name": "dependent_pathway_step_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            }
+        ]
+    },
+    {
+        "entity_name": "dependent_opportunity",
+        "description": "Training or job row built from a final dependent pathway. sdms_url is the SDMS redirect.",
+        "fields": [
+            {
+                "field_name": "qp_code",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "nsqf_level",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "summary",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "title",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "kind",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "sdms_url",
+                "field_data_type": "Text",
+                "attributes": {}
+            },
+            {
+                "field_name": "dependent_pathway_id",
+                "field_data_type": "FK",
+                "attributes": {
+                    "target_entity": "dependent_pathway",
+                    "join_column": "dependent_pathway_id"
+                }
+            },
+            {
+                "field_name": "dependent_opportunity_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            }
+        ]
+    }
+]

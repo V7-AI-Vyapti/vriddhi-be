@@ -1,0 +1,616 @@
+[
+    {
+        "configured_tool_name": "import_skills",
+        "description": "Load skill.csv into the trade catalog.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_skills_trigger",
+            "api_endpoint_path": "/files/ingest/import-skills",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "skill",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "skill"
+        }
+    },
+    {
+        "configured_tool_name": "import_nsqf_qualifications",
+        "description": "Load nsqf_qualification.csv. pathway_use selects the pack for a gap or a dependent.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_nsqf_qualifications_trigger",
+            "api_endpoint_path": "/files/ingest/import-nsqf-qualifications",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "nsqf_qualification",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "nsqf_qualification"
+        }
+    },
+    {
+        "configured_tool_name": "import_counsellors",
+        "description": "Load counsellor.csv for Andhra Pradesh cadres.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_counsellors_trigger",
+            "api_endpoint_path": "/files/ingest/import-counsellors",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "counsellor",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "counsellor"
+        }
+    },
+    {
+        "configured_tool_name": "import_workers",
+        "description": "Load worker.csv. Row order becomes worker_id for the other files.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_workers_trigger",
+            "api_endpoint_path": "/files/ingest/import-workers",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "worker",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "worker"
+        }
+    },
+    {
+        "configured_tool_name": "import_qualifications",
+        "description": "Load qualification.csv. worker_id matches worker.csv row order.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_qualifications_trigger",
+            "api_endpoint_path": "/files/ingest/import-qualifications",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "qualification",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "qualification"
+        }
+    },
+    {
+        "configured_tool_name": "import_experiences",
+        "description": "Load experience.csv. worker_id matches worker.csv row order.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_experiences_trigger",
+            "api_endpoint_path": "/files/ingest/import-experiences",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "experience",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "experience"
+        }
+    },
+    {
+        "configured_tool_name": "import_dependents",
+        "description": "Load dependent.csv. worker_id matches worker.csv row order.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_dependents_trigger",
+            "api_endpoint_path": "/files/ingest/import-dependents",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "dependent",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "dependent"
+        }
+    },
+    {
+        "configured_tool_name": "import_career_goals",
+        "description": "Load career_goal.csv for the three worker stories.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_career_goals_trigger",
+            "api_endpoint_path": "/files/ingest/import-career-goals",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "career_goal",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "career_goal"
+        }
+    },
+    {
+        "configured_tool_name": "import_assessments",
+        "description": "Load assessment.csv. answers is pipe-separated option indexes such as 2|2|2.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_assessments_trigger",
+            "api_endpoint_path": "/files/ingest/import-assessments",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "assessment",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "assessment"
+        }
+    },
+    {
+        "configured_tool_name": "import_worker_assessments",
+        "description": "Load worker_assessment.csv. worker_id matches worker.csv row order. answers is pipe-separated option indexes such as 2|2|2.",
+        "tool_type_name": "file_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "import_worker_assessments_trigger",
+            "api_endpoint_path": "/files/ingest/import-worker-assessments",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "worker_assessment",
+        "additional_json_data": {
+            "source_file_format_name": "CSV",
+            "target_entity_name": "worker_assessment"
+        }
+    },
+    {
+        "configured_tool_name": "build_skill_passport",
+        "description": "Build one skill passport row per worker from worker, skill, experience, and qualification.",
+        "tool_type_name": "entity_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "build_skill_passport_trigger",
+            "api_endpoint_path": "/entities/transform/build-skill-passport",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "skill_passport",
+        "additional_json_data": {
+            "source_entity_name": "worker",
+            "target_entity_name": "skill_passport"
+        }
+    },
+    {
+        "configured_tool_name": "build_skill_gap",
+        "description": "Compare each career goal with that worker skill passport and the role requirements.",
+        "tool_type_name": "entity_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "build_skill_gap_trigger",
+            "api_endpoint_path": "/entities/transform/build-skill-gap",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "skill_gap",
+        "additional_json_data": {
+            "source_entity_name": "career_goal",
+            "target_entity_name": "skill_gap"
+        }
+    },
+    {
+        "configured_tool_name": "build_pathway",
+        "description": "Turn each skill gap into a worker pathway. The psychometric result picks the NSQF pack. A worker with no score is skipped.",
+        "tool_type_name": "entity_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "build_pathway_trigger",
+            "api_endpoint_path": "/entities/transform/build-pathway",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "worker_pathway",
+        "additional_json_data": {
+            "source_entity_name": "skill_gap",
+            "target_entity_name": "worker_pathway"
+        }
+    },
+    {
+        "configured_tool_name": "build_pathway_steps",
+        "description": "Expand each worker pathway into ordered steps.",
+        "tool_type_name": "entity_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "build_pathway_steps_trigger",
+            "api_endpoint_path": "/entities/transform/build-pathway-steps",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "worker_pathway_step",
+        "additional_json_data": {
+            "source_entity_name": "worker_pathway",
+            "target_entity_name": "worker_pathway_step"
+        }
+    },
+    {
+        "configured_tool_name": "score_assessment",
+        "description": "Score dependent psychometric answers into an assessment result.",
+        "tool_type_name": "entity_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "score_assessment_trigger",
+            "api_endpoint_path": "/entities/transform/score-assessment",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "assessment_result",
+        "additional_json_data": {
+            "source_entity_name": "assessment",
+            "target_entity_name": "assessment_result"
+        }
+    },
+    {
+        "configured_tool_name": "score_worker_assessment",
+        "description": "Score worker psychometric answers into a worker assessment result.",
+        "tool_type_name": "entity_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "score_worker_assessment_trigger",
+            "api_endpoint_path": "/entities/transform/score-worker-assessment",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "worker_assessment_result",
+        "additional_json_data": {
+            "source_entity_name": "worker_assessment",
+            "target_entity_name": "worker_assessment_result"
+        }
+    },
+    {
+        "configured_tool_name": "build_dependent_pathways",
+        "description": "Emit three dependent pathways from the parent trade. The recommended kind is chosen.",
+        "tool_type_name": "entity_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "build_dependent_pathways_trigger",
+            "api_endpoint_path": "/entities/transform/build-dependent-pathways",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "dependent_pathway",
+        "additional_json_data": {
+            "source_entity_name": "assessment_result",
+            "target_entity_name": "dependent_pathway"
+        }
+    },
+    {
+        "configured_tool_name": "build_dependent_pathway_steps",
+        "description": "Expand each dependent pathway into ordered steps.",
+        "tool_type_name": "entity_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "build_dependent_pathway_steps_trigger",
+            "api_endpoint_path": "/entities/transform/build-dependent-pathway-steps",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "dependent_pathway_step",
+        "additional_json_data": {
+            "source_entity_name": "dependent_pathway",
+            "target_entity_name": "dependent_pathway_step"
+        }
+    },
+    {
+        "configured_tool_name": "build_opportunity",
+        "description": "Copy final worker pathways into worker opportunity rows. sdms_url is the SDMS redirect.",
+        "tool_type_name": "entity_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "build_opportunity_trigger",
+            "api_endpoint_path": "/entities/transform/build-opportunity",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "worker_opportunity",
+        "additional_json_data": {
+            "source_entity_name": "worker_pathway",
+            "target_entity_name": "worker_opportunity"
+        }
+    },
+    {
+        "configured_tool_name": "build_dependent_opportunity",
+        "description": "Copy final dependent pathways into dependent opportunity rows. sdms_url is the SDMS redirect.",
+        "tool_type_name": "entity_ingest_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "build_dependent_opportunity_trigger",
+            "api_endpoint_path": "/entities/transform/build-dependent-opportunity",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": "dependent_opportunity",
+        "additional_json_data": {
+            "source_entity_name": "dependent_pathway",
+            "target_entity_name": "dependent_opportunity"
+        }
+    },
+    {
+        "configured_tool_name": "list_worker_nsqf_roles",
+        "description": "After the psychometric test, return NSQF roles whose skill matches the worker. Direct employment roles come first.",
+        "tool_type_name": "api_generate_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "list_worker_nsqf_roles_trigger",
+            "api_endpoint_path": "/worker-nsqf-roles",
+            "api_method_type": "get",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "execution_type": "SYNC",
+            "method": "GET",
+            "route_path": "/worker-nsqf-roles",
+            "permission_action": "list",
+            "tags": [
+                "career"
+            ],
+            "status_code": 200
+        }
+    },
+    {
+        "configured_tool_name": "find_worker_by_phone",
+        "description": "Find the worker whose phone matches the last 10 digits.",
+        "tool_type_name": "api_generate_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "find_worker_by_phone_trigger",
+            "api_endpoint_path": "/worker-by-phone",
+            "api_method_type": "get",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "execution_type": "SYNC",
+            "method": "GET",
+            "route_path": "/worker-by-phone",
+            "permission_action": "view",
+            "tags": [
+                "career"
+            ],
+            "status_code": 200
+        }
+    },
+    {
+        "configured_tool_name": "save_worker_assessment_score",
+        "description": "Save one worker psychometric test and return the score.",
+        "tool_type_name": "api_generate_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "save_worker_assessment_score_trigger",
+            "api_endpoint_path": "/worker-assessment-score",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "execution_type": "SYNC",
+            "method": "POST",
+            "route_path": "/worker-assessment-score",
+            "permission_action": "create",
+            "tags": [
+                "career"
+            ],
+            "status_code": 200
+        }
+    },
+    {
+        "configured_tool_name": "reset_worker_assessment",
+        "description": "Delete one worker psychometric test and its score. The passport and pathways stay.",
+        "tool_type_name": "api_generate_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "reset_worker_assessment_trigger",
+            "api_endpoint_path": "/worker-assessment/reset",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "execution_type": "SYNC",
+            "method": "POST",
+            "route_path": "/worker-assessment/reset",
+            "permission_action": "delete",
+            "tags": [
+                "career"
+            ],
+            "status_code": 200
+        }
+    },
+    {
+        "configured_tool_name": "score_saved_worker_assessment",
+        "description": "Score one worker from the psychometric answers already saved.",
+        "tool_type_name": "api_generate_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "score_saved_worker_assessment_trigger",
+            "api_endpoint_path": "/worker-assessment/score",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "execution_type": "SYNC",
+            "method": "POST",
+            "route_path": "/worker-assessment/score",
+            "permission_action": "create",
+            "tags": [
+                "career"
+            ],
+            "status_code": 200
+        }
+    },
+    {
+        "configured_tool_name": "build_one_worker_pathway",
+        "description": "Build the passport, gap, pathway, and steps for one worker. Pass nsqf_qualification_id to keep that role.",
+        "tool_type_name": "api_generate_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "build_one_worker_pathway_trigger",
+            "api_endpoint_path": "/worker-pathway",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "execution_type": "SYNC",
+            "method": "POST",
+            "route_path": "/worker-pathway",
+            "permission_action": "create",
+            "tags": [
+                "career"
+            ],
+            "status_code": 200
+        }
+    },
+    {
+        "configured_tool_name": "read_worker_career",
+        "description": "Return one worker passport, goals, gaps, pathways, steps, and latest test result.",
+        "tool_type_name": "api_generate_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "read_worker_career_trigger",
+            "api_endpoint_path": "/worker-career",
+            "api_method_type": "get",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "execution_type": "SYNC",
+            "method": "GET",
+            "route_path": "/worker-career",
+            "permission_action": "view",
+            "tags": [
+                "career"
+            ],
+            "status_code": 200
+        }
+    },
+    {
+        "configured_tool_name": "save_dependent_assessment",
+        "description": "Save one dependent test, score it, and build three pathways with steps.",
+        "tool_type_name": "api_generate_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "save_dependent_assessment_trigger",
+            "api_endpoint_path": "/dependent-assessment",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "execution_type": "SYNC",
+            "method": "POST",
+            "route_path": "/dependent-assessment",
+            "permission_action": "create",
+            "tags": [
+                "career"
+            ],
+            "status_code": 200
+        }
+    },
+    {
+        "configured_tool_name": "choose_dependent_pathway",
+        "description": "Keep one dependent pathway kind and clear the others.",
+        "tool_type_name": "api_generate_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "choose_dependent_pathway_trigger",
+            "api_endpoint_path": "/dependent-pathway/choose",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "execution_type": "SYNC",
+            "method": "POST",
+            "route_path": "/dependent-pathway/choose",
+            "permission_action": "update",
+            "tags": [
+                "career"
+            ],
+            "status_code": 200
+        }
+    },
+    {
+        "configured_tool_name": "read_counsellor_caseload",
+        "description": "Return the worker and dependent pathways assigned to one counsellor.",
+        "tool_type_name": "api_generate_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "read_counsellor_caseload_trigger",
+            "api_endpoint_path": "/counsellor-caseload",
+            "api_method_type": "get",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "execution_type": "SYNC",
+            "method": "GET",
+            "route_path": "/counsellor-caseload",
+            "permission_action": "view",
+            "tags": [
+                "career"
+            ],
+            "status_code": 200
+        }
+    },
+    {
+        "configured_tool_name": "finalise_worker_pathway",
+        "description": "Mark one worker pathway final and create its opportunity.",
+        "tool_type_name": "api_generate_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "finalise_worker_pathway_trigger",
+            "api_endpoint_path": "/worker-opportunity",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "execution_type": "SYNC",
+            "method": "POST",
+            "route_path": "/worker-opportunity",
+            "permission_action": "create",
+            "tags": [
+                "career"
+            ],
+            "status_code": 200
+        }
+    },
+    {
+        "configured_tool_name": "finalise_dependent_pathway",
+        "description": "Mark one dependent pathway final and create its opportunity.",
+        "tool_type_name": "api_generate_protocol",
+        "api_endpoint": {
+            "api_endpoint_name": "finalise_dependent_pathway_trigger",
+            "api_endpoint_path": "/dependent-opportunity",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "execution_type": "SYNC",
+            "method": "POST",
+            "route_path": "/dependent-opportunity",
+            "permission_action": "create",
+            "tags": [
+                "career"
+            ],
+            "status_code": 200
+        }
+    },
+    {
+        "configured_tool_name": "excel_to_csv_xls",
+        "description": "Convert XLS workbook to CSV",
+        "tool_type_name": "file_management",
+        "api_endpoint": {
+            "api_endpoint_name": "excel_to_csv_xls_trigger",
+            "api_endpoint_path": "/files/:fileId/tools/excel-to-csv",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "source_file_format_name": "XLS"
+        }
+    },
+    {
+        "configured_tool_name": "excel_to_csv_xlsx",
+        "description": "Convert XLSX workbook to CSV",
+        "tool_type_name": "file_management",
+        "api_endpoint": {
+            "api_endpoint_name": "excel_to_csv_xlsx_trigger",
+            "api_endpoint_path": "/files/:fileId/tools/excel-to-csv",
+            "api_method_type": "post",
+            "api_content_type": "application/json"
+        },
+        "target_entity_name": null,
+        "additional_json_data": {
+            "source_file_format_name": "XLSX"
+        }
+    }
+]
