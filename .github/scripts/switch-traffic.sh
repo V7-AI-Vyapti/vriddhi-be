@@ -9,6 +9,7 @@
 #   2. Reloads Nginx
 #   3. Stops/removes old blue containers
 #   4. Renames green containers to blue
+
 set -euo pipefail
 
 SLUG="${1:?slug required}"
@@ -29,6 +30,13 @@ if [ -z "$TARGET_PORT" ]; then
     exit 1
   fi
   echo "[switch-traffic] Auto-detected green port ${TARGET_PORT}" >&2
+fi
+
+# Validate target port before modifying Nginx
+if ! [[ "$TARGET_PORT" =~ ^[0-9]{1,5}$ ]] ||
+   (( 10#$TARGET_PORT < 1 || 10#$TARGET_PORT > 65535 )); then
+  echo "ERROR: Invalid target port: $TARGET_PORT" >&2
+  exit 1
 fi
 
 echo "[switch-traffic] Switching live traffic for ${DOMAIN} → 127.0.0.1:${TARGET_PORT}..." >&2
@@ -67,6 +75,7 @@ if docker inspect "$PLATFORM_GREEN" >/dev/null 2>&1; then
   docker rm -f "$PLATFORM_BLUE" 2>/dev/null || true
   docker rename "$PLATFORM_GREEN" "$PLATFORM_BLUE" 2>/dev/null || true
 fi
+
 if docker inspect "$WORKER_GREEN" >/dev/null 2>&1; then
   docker rm -f "$WORKER_BLUE" 2>/dev/null || true
   docker rename "$WORKER_GREEN" "$WORKER_BLUE" 2>/dev/null || true
